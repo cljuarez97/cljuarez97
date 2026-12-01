@@ -18,5 +18,5 @@ Cada clínica tiene su web, que reserva citas con la API de Bichitech.
 
 ## Otros proyectos
 
-- **[Atril](https://cljuarez97.github.io/atril/)**: app para aprender a leer música en las siete claves, con pentagrama interactivo, piano de 88 teclas, tonalidades, lectura e intervalos en afinación exacta. [Código](https://github.com/cljuarez97/atril).
+- **[Atril](https://cljuarez97.github.io/atril/)**: app para aprender a leer música en las siete claves: pentagrama interactivo, piano de 88 teclas, tonalidades, lectura e intervalos, 21 instrumentos con su transposición, afinador y metrónomo. [Código](https://github.com/cljuarez97/atril).
 - **Fabian GYM**: rutinas con video, dietas y medidas corporales. *Repositorio privado.*
