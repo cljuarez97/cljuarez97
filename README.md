@@ -1,22 +1,32 @@
 # César Juárez
 
-Desarrollador full-stack con enfoque en frontend, UX/UI, accesibilidad y rendimiento.
+Desarrollador full-stack con enfoque en frontend, UX/UI, accesibilidad y rendimiento. Portafolio: [cljuarez97.github.io/cesar-juarez](https://cljuarez97.github.io/cesar-juarez/)
 
-## Bichitech
+## Proyectos
 
-Plataforma de gestión para clínicas: agenda, expediente, inventario, caja, POS y facturación electrónica (FEL). Es una sola aplicación multi-clínica (Laravel, Filament y PostgreSQL); cada clínica trabaja en su propio espacio aislado. *Repositorio privado.*
+### Bichitech
 
-### Clínicas con Bichitech
+Plataforma por suscripción para clínicas de medicina estética, odontología, ginecología y medicina general: agenda y reservas en línea, expediente clínico cifrado, odontograma y periodontograma, inventario con caducidades, punto de venta y caja, facturación electrónica FEL para Guatemala, avisos por correo y WhatsApp y Google Calendar. Una sola aplicación multi-clínica con seguridad por fila en PostgreSQL y verificación en dos pasos, más una app móvil que trabaja sin conexión.
 
-Cada clínica tiene su web, que reserva citas con la API de Bichitech.
+Laravel · PHP · PostgreSQL · Filament · Livewire · React Native (Expo). *Repositorio privado.*
 
-| Clínica | Especialidad | Web | Código |
-|---|---|---|---|
-| Alaria Clínica Estética | Medicina estética | [Ver sitio](https://cljuarez97.github.io/alaria-landing/) | [alaria-landing](https://github.com/cljuarez97/alaria-landing) |
-| Dental Kaizen | Odontología | [Ver sitio](https://cljuarez97.github.io/dental-kaizen-landing/) | [dental-kaizen-landing](https://github.com/cljuarez97/dental-kaizen-landing) |
-| Clínica Ginecológica Dra. Andrea | Ginecología y obstetricia | [Ver sitio](https://cljuarez97.github.io/dra-andrea-landing/) | [dra-andrea-landing](https://github.com/cljuarez97/dra-andrea-landing) |
+### Atril
 
-## Otros proyectos
+[App](https://cljuarez97.github.io/atril/) para aprender a leer música en las siete claves: pentagrama interactivo, piano de 88 teclas, tonalidades, lectura e intervalos, 21 instrumentos con su transposición, afinador y metrónomo. [Código](https://github.com/cljuarez97/atril).
 
-- **[Atril](https://cljuarez97.github.io/atril/)**: app para aprender a leer música en las siete claves: pentagrama interactivo, piano de 88 teclas, tonalidades, lectura e intervalos, 21 instrumentos con su transposición, afinador y metrónomo. [Código](https://github.com/cljuarez97/atril).
-- **Fabian GYM**: rutinas con video, dietas y medidas corporales. *Repositorio privado.*
+### Cubo Cardinal
+
+Tablero 3D con las seis caras financieras de una aseguradora y un asistente de IA para consultar los datos (ficticios). Next.js · TypeScript. *Repositorio privado.*
+
+### Fabian GYM
+
+Rutinas con video, dietas y medidas corporales con historial y gráficas. Laravel · Livewire · Filament · PostgreSQL. *Repositorio privado.*
+
+## Webs de clínicas
+
+Páginas públicas de las clínicas que usan Bichitech, cada una en su repositorio.
+
+- [Alaria Clínica Estética](https://cljuarez97.github.io/alaria-landing/) · [código](https://github.com/cljuarez97/alaria-landing)
+- [MEDICORE · Dr. Roger Cahuec](https://cljuarez97.github.io/medicore/) · [código](https://github.com/cljuarez97/medicore)
+- [Clínica Ginecológica Dra. Andrea](https://cljuarez97.github.io/dra-andrea/) · [código](https://github.com/cljuarez97/dra-andrea)
+- [Dental Kaizen](https://cljuarez97.github.io/dental-kaizen/) · [código](https://github.com/cljuarez97/dental-kaizen)
